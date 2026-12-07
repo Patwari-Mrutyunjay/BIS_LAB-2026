@@ -1,0 +1,27 @@
+Name: Patwari Mrutyunjay Prakash USN: 1BF24CS214
+Generation  10 | Best fitness:  20.00
+Generation  20 | Best fitness:  20.00
+Generation  30 | Best fitness:  20.00
+Generation  40 | Best fitness:  20.00
+Generation  50 | Best fitness:  20.00
+Generation  60 | Best fitness:  20.00
+Generation  70 | Best fitness:  20.00
+Generation  80 | Best fitness:  20.00
+Generation  90 | Best fitness:  20.00
+Generation 100 | Best fitness:  20.00
+
+Best chromosome : 110 001 110 100 101 011 001 100
+Best fitness    : 20.00
+
+Column | Gene | Tile       | Height
+     1 | 110 | Flat       | 0
+     2 | 001 | SmallPit   | 0
+     3 | 110 | Coin       | 0
+     4 | 100 | HighPlat   | 2
+     5 | 101 | Enemy      | 0
+     6 | 011 | LowPlat    | 1
+     7 | 001 | SmallPit   | 0
+     8 | 100 | Exit       | 0
+
+Bot progress      : 1.00 (exit reached)
+Challenge types   : 5 | Frustration instances: 0

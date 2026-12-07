@@ -1,0 +1,24 @@
+Name: Patwari Mrutyunjay Prakash USN: 1BF24CS214
+Generation  50 | Best fitness: 99.5715 | Train MAE: 0.4285 mm
+Generation 100 | Best fitness: 99.5715 | Train MAE: 0.4285 mm
+Generation 150 | Best fitness: 99.5715 | Train MAE: 0.4285 mm
+Generation 200 | Best fitness: 99.5715 | Train MAE: 0.4285 mm
+Generation 250 | Best fitness: 99.5715 | Train MAE: 0.4285 mm
+Generation 300 | Best fitness: 99.5715 | Train MAE: 0.4285 mm
+Generation 350 | Best fitness: 99.5715 | Train MAE: 0.4285 mm
+Generation 400 | Best fitness: 99.5715 | Train MAE: 0.4285 mm
+Generation 450 | Best fitness: 99.5715 | Train MAE: 0.4285 mm
+Generation 500 | Best fitness: 99.5715 | Train MAE: 0.4285 mm
+
+Best gene       : * sin P - sin 2 | H 1 H 2 T 2 2
+Evolved formula : Rainfall (mm) = (sin((sin(H) - 2)) * P)
+Train MAE : 0.4285 mm
+Test MAE  : 0.5130 mm
+Test R^2  : 0.8241
+
+Test day |   T    |   P    |   H    | Actual mm | Predicted mm
+     151 |   5.05 |   2.92 |   0.30 |     -1.34 |        -2.90
+     152 |   7.25 |   0.44 |   0.54 |     -0.80 |        -0.44
+     153 |   5.35 |   3.46 |   0.64 |     -3.47 |        -3.41
+     154 |   3.16 |   2.61 |   0.87 |     -2.61 |        -2.46
+     155 |   4.94 |   2.61 |   0.70 |     -2.78 |        -2.55

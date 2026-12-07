@@ -1,0 +1,38 @@
+Name: Patwari Mrutyunjay Prakash USN: 1BF24CS214
+Iteration   1 | Best fitness F(T) = 185
+Iteration  10 | Best fitness F(T) = 134
+Iteration  20 | Best fitness F(T) = 66
+Iteration  30 | Best fitness F(T) = 44
+Iteration  40 | Best fitness F(T) = 44
+Iteration  50 | Best fitness F(T) = 44
+Iteration  60 | Best fitness F(T) = 44
+Iteration  70 | Best fitness F(T) = 44
+Iteration  80 | Best fitness F(T) = 44
+Iteration  90 | Best fitness F(T) = 44
+Iteration 100 | Best fitness F(T) = 44
+
+Best fitness F(T) = 44  (Cf=2, Cr=0, M=2, U=7)
+
+Class_A
+Day   P1        P2        P3        P4        P5        
+Mon   Math      Free      Chemistry Free      Free      
+Tue   Free      English   Math      Chemistry Free      
+Wed   Free      Chemistry Free      Physics   Chemistry 
+Thu   Free      Computer  Physics   Free      English   
+Fri   Free      Free      Free      Free      Free      
+
+Class_B
+Day   P1        P2        P3        P4        P5        
+Mon   Chemistry Free      Free      English   Physics   
+Tue   Physics   Math      Free      Free      Math      
+Wed   English   Free      Math      Free      Computer  
+Thu   Physics   Free      Free      Math      Computer  
+Fri   Computer  Free      Chemistry Chemistry Computer  
+
+Class_C
+Day   P1        P2        P3        P4        P5        
+Mon   Free      English   Chemistry Chemistry Free      
+Tue   Free      Free      Free      Free      Chemistry 
+Wed   Free      Computer  Free      English   Free      
+Thu   Free      Chemistry Chemistry Physics   Free      
+Fri   Chemistry Math      Math      Computer  English   

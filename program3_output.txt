@@ -1,0 +1,24 @@
+Name: Patwari Mrutyunjay Prakash USN: 1BF24CS214
+Ciphertext length N = 633 letters
+Ciphertext preview : olnfnuolnxxnkbxoquaroluoolnxuagfbejrqobk
+
+Iter | best chi-square F | key accuracy | decrypted text (first 40 letters)
+   1 |            989.36 |         3.3% | aumpmraumssmhisanrewauraaumsrecpivgwnaih
+  20 |           1000.55 |         0.0% | ntflfrntfwwfvewnhraintrnntfwrapleksihnev
+  40 |            940.56 |         0.0% | oritiforiwwikewonfbyorfooriwfbstexvynoek
+  60 |            624.62 |         2.5% | iorpreiorbbrahbiceluioeiiorbelmphkyuciha
+  80 |            253.32 |         2.5% | onakaeonaccabhcouelroneoonaceltkhpsruohb
+ 100 |            267.54 |         7.9% | iankneianccnyhcioeldiaeiianceltkhpsdoihy
+ 120 |            204.44 |         7.9% | oiapaeoiaccayhconeldoieooiaceltphksdnohy
+ 140 |            197.67 |         3.9% | oiapaeoiaccayhconelroieooiaceltphksrnohy
+ 160 |            196.10 |         2.5% | oiapaeoiaccayhconelroieooiaceltphksrnohy
+ 180 |            196.10 |         2.5% | oiapaeoiaccayhconelroieooiaceltphksrnohy
+ 200 |            196.10 |         2.5% | oiapaeoiaccayhconelroieooiaceltphksrnohy
+
+Recovered key (cipher -> plain) : a>l b>h c>x d>m e>k f>p g>t h>w i>v j>s k>y l>i m>b n>a o>o p>d q>n r>r s>f t>u u>e v>q w>j x>c y>z z>g
+True key      (cipher -> plain) : a>i b>o c>q d>c e>u f>w g>n h>v i>k j>l k>p l>h m>f n>e o>t p>j q>s r>d s>m t>y u>a v>x w>b x>r y>z z>g
+
+Final chi-square F (recovered key) : 196.10
+Chi-square F with the true key     : 31.91
+Letters decrypted correctly        : 2.5%
+Decrypted text : oiapaeoiaccayhconelroieooiaceltphksrnohyjuoiaawatltgetroiapltrphksrmeccuoianfasshbpaoaecoiemchnnoiawessaubecfacnpesvarhk

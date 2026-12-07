@@ -1,0 +1,23 @@
+Name: Patwari Mrutyunjay Prakash USN: 1BF24CS214
+Run 1: notebook setting (T = 2 iterations)
+
+Iteration 1
+Cell |   x    |  f(x)
+C1   |   3.00 |   11.00
+C2   |   5.50 |   14.75
+C3   |   4.50 |    8.75
+C4   |   4.50 |    8.75
+Best so far: x = 4.50, f = 8.75
+
+Iteration 2
+Cell |   x    |  f(x)
+C1   |   3.75 |    8.19
+C2   |   5.00 |   11.00
+C3   |   4.50 |    8.75
+C4   |   4.50 |    8.75
+Best so far: x = 3.75, f = 8.19
+
+Best prototype after 2 iterations: x = 3.75, f(x) = 8.19
+
+Run 2: same algorithm with T = 20 iterations -> best x = 4.125, f(x) = 8.047
+Exact optimum (mean of the samples) = 4.0, f(x) = 8.0

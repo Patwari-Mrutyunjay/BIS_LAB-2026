@@ -1,0 +1,22 @@
+Name: Patwari Mrutyunjay Prakash USN: 1BF24CS214
+Initial particle evaluation (first 3 particles)
+Particle | Water W (L) | Deviation D (%) | Fitness F
+P1        |       127.7 |           11.42 |    184.81
+P2        |        43.4 |           21.21 |    149.41
+P3        |        30.2 |           21.20 |    136.15
+
+Iteration   1 | gbest fitness F =  100.148
+Iteration  20 | gbest fitness F =   93.502
+Iteration  40 | gbest fitness F =   93.432
+Iteration  60 | gbest fitness F =   93.363
+Iteration  80 | gbest fitness F =   93.354
+Iteration 100 | gbest fitness F =   93.339
+
+Optimised water allocation
+Zone | Current % | Water (L) | Final moisture % | Desired %
+A    |      20.0 |     40.00 |            40.00 |      40.0
+B    |      30.0 |     33.33 |            40.00 |      40.0
+C    |      35.0 |     20.00 |            40.00 |      40.0
+
+Total water W = 93.33 L | Deviation D = 0.0022 % | Fitness F = 93.34
+Equal allocation of 40 L per zone: F = 155.00

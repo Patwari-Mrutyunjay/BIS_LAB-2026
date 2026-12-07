@@ -1,0 +1,21 @@
+Name: Patwari Mrutyunjay Prakash USN: 1BF24CS214
+Bins (fill level %) and whether they are emptied this round:
+  Depot  at (0, 0) km | fill   0% | EMPTY
+  A      at (2, 0) km | fill  85% | EMPTY
+  B      at (2, 2) km | fill  40% | skip
+  C      at (0, 2) km | fill  75% | EMPTY
+  D      at (4, 2) km | fill  90% | EMPTY
+  E      at (4, 0) km | fill  72% | EMPTY
+  F      at (1, 4) km | fill  78% | EMPTY
+
+Iteration   1 | Best route length: 16.831 km
+Iteration  20 | Best route length: 13.842 km
+Iteration  40 | Best route length: 13.842 km
+Iteration  60 | Best route length: 13.842 km
+Iteration  80 | Best route length: 13.842 km
+Iteration 100 | Best route length: 13.842 km
+
+Best route : Depot -> C -> F -> D -> E -> A -> Depot
+Distance   : 13.842 km
+Check (brute force over all 120 orders) : 13.842 km
+Fixed route visiting all six bins: 21.123 km
